@@ -2,6 +2,8 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-vTyhejX01tWXozUIZC3ATZy/ijxnVWzEVLDSsFdkvvo='; style-src 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>وائل الزين | Wail Elzain</title>
 <meta name="description" content="وائل الزين، مصمم تطبيقات للمطاعم والشركات. اختر نشاطك وجرّب التطبيق بنفسك.">
@@ -117,6 +119,7 @@ figcaption b{display:block;color:var(--txt);font-size:1.15rem}
 .can span{color:var(--dim)}
 .end{text-align:center;padding-block:70px 56px}
 .end p{color:var(--dim);margin-bottom:1.6rem}
+.end .cr{font-size:14px;margin:26px 0 0}
 .end .sig{margin-top:92px}
 @media(min-width:900px){
 .hero{min-height:100vh;padding-block:44px}
@@ -172,8 +175,11 @@ figcaption b{display:block;color:var(--txt);font-size:1.15rem}
 <p>اكتب لي نوع عملك، وأجهز لك تصورًا يناسبه.</p>
 <a class="btn" href="https://wa.me/96894705916?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%20%D9%84%D8%B9%D9%85%D9%84%D9%8A%3A%20" target="_blank" rel="noopener">راسلني على واتساب</a>
 <div class="sig"><small>DESIGNED BY</small><div class="n" data-n></div><div class="dia"><i></i></div></div>
+<p class="cr">© 2026 وائل الزين. جميع الحقوق محفوظة.</p>
 </div></footer>
 <script>
+const HOME='walzainn-creator.github.io';if(location.protocol!='file:'&&!['localhost',HOME].includes(location.hostname))location.replace('https://'+HOME+'/');
+if(top!==self){document.documentElement.style.display='none';try{top.location=self.location.href}catch(e){}}
 const $=s=>document.querySelector(s),scr=$('#scr'),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 document.querySelectorAll('[data-n]').forEach(e=>e.innerHTML=[...'WAIL ELZAIN'].map((c,i)=>c==' '?' ':`<span style="animation-delay:${.7+i*.07}s">${c}</span>`).join(''));
 const sp=$('#sp'),off=()=>sp.classList.add('off');let seen;try{seen=sessionStorage.w;sessionStorage.w=1}catch(e){}
