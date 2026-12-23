@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>وائل الزين | تصميم تطبيقات للمطاعم والشركات</title>
+<meta name="description" content="تطبيقات تعمل على الهاتف، مصممة حسب طريقة عملك: طلبات المطاعم، الفواتير، الرواتب، المشاريع والمواقف.">
+<meta name="theme-color" content="#33101a">
+<meta property="og:type" content="website">
+<meta property="og:title" content="وائل الزين | تصميم تطبيقات">
+<meta property="og:description" content="تطبيقات للمطاعم والشركات. جرّب نموذج الطلب بنفسك.">
+<meta property="og:url" content="https://walzainn-creator.github.io/">
+<meta property="og:image" content="https://walzainn-creator.github.io/cover.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/reem-kufi@5/arabic-600.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/reem-kufi@5/latin-600.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans-arabic@5/arabic-400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans-arabic@5/arabic-600.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans-arabic@5/latin-400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans-arabic@5/latin-600.css">
+<style>
+:root{--liver:#33101a;--liver2:#4b1a27;--gold:#dcae55;--pale:#f3e9ea;--ink:#2a1218;--soft:#6d4b53;--wa:#0f6b4f}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font:400 17px/1.8 "IBM Plex Sans Arabic",Tahoma,sans-serif;color:var(--ink);background:#fff}
+h1,h2{font-family:"Reem Kufi","IBM Plex Sans Arabic",Tahoma,sans-serif;font-weight:600;line-height:1.35;text-wrap:balance}
+h2{font-size:clamp(1.7rem,5vw,2.4rem);margin-bottom:.5rem}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.in{max-width:1040px;margin:auto;padding-inline:22px}
+.btn{display:inline-block;background:var(--gold);color:var(--liver);font-weight:600;text-decoration:none;padding:.75rem 1.5rem;border-radius:6px}
+.btn:hover{background:#ebc476}
+.hero{background:var(--liver);color:var(--pale);padding-block:26px 64px}
+.name{font-family:"Reem Kufi",Tahoma,sans-serif;font-weight:600;font-size:1.3rem;color:var(--gold);margin-bottom:44px}
+.hero h1{font-size:clamp(2.1rem,7.6vw,3.7rem);max-width:15em;margin-bottom:1rem}
+.hero .lead{max-width:34em;margin-bottom:1.6rem}
+.demo{margin-top:52px;display:grid;gap:22px}
+.demo>p{font-weight:600;color:var(--gold)}
+.menu{background:#fff;color:var(--ink);border-radius:22px;padding:20px 18px 8px}
+.menu strong{font-size:1.15rem}
+.menu small,.chat small{display:block;color:var(--soft);font-size:.85rem}
+.dish{display:flex;align-items:center;gap:12px;padding:12px 0;border-top:1px solid #eadcdf}
+.menu small+.dish{margin-top:12px}
+.dish span{flex:1}
+.dish b{font-weight:400;color:var(--soft);display:block;font-size:.92rem}
+.qty{display:flex;align-items:center;gap:4px}
+.qty button{width:44px;height:44px;border:0;border-radius:50%;background:var(--liver);color:#fff;font:600 1.3rem/1 Tahoma,sans-serif;cursor:pointer}
+.qty button:disabled{background:#eadcdf;color:#8a6a72;cursor:default}
+.qty output{min-width:1.6em;text-align:center;font-weight:600}
+.chat{background:#e4ded6;color:var(--ink);border-radius:22px;padding:20px 18px;align-self:stretch}
+.bubble{background:#dcf5d3;border-radius:14px 2px 14px 14px;padding:12px 14px;margin-top:14px;white-space:pre-line;min-height:9.5em}
+section{padding-block:68px}
+.rest .in{display:grid;gap:28px}
+.rest p,.how p{color:var(--soft)}
+dl div{padding:16px 0;border-top:1px solid #e3d2d6}
+dt{font-weight:600;font-size:1.1rem}
+dd{margin:0;color:var(--soft)}
+.biz{background:var(--pale)}
+.biz .sub{color:var(--soft);margin-bottom:24px}
+details{border-top:1px solid #d6bfc5}
+details:last-of-type{border-bottom:1px solid #d6bfc5}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;padding:18px 0;font-weight:600;font-size:1.15rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:#8b2f45;font:400 1.6rem/1.2 Tahoma,sans-serif}
+details[open] summary::after{content:"−"}
+details p{max-width:40em;padding-bottom:8px}
+details a{display:inline-block;color:#8b2f45;font-weight:600;padding:8px 0 20px}
+ol{list-style:none;padding:0;counter-reset:s;display:grid;gap:24px;margin-top:26px}
+ol li{counter-increment:s;display:grid;grid-template-columns:2.4rem 1fr}
+ol li::before{content:counter(s);font:600 1.9rem/1.2 "Reem Kufi",Tahoma,sans-serif;color:#8b2f45}
+footer{background:var(--liver);color:var(--pale);padding-block:64px 40px}
+footer p{margin-bottom:1.5rem;max-width:34em}
+.mail{display:block;margin-top:1.4rem;width:max-content;max-width:100%;padding-block:6px}
+.sig{direction:ltr;text-align:center;margin-top:64px;font:600 clamp(.95rem,4.2vw,1.35rem)/1.6 "Reem Kufi",Georgia,serif;letter-spacing:.14em;color:var(--gold);background:linear-gradient(100deg,#b98835 35%,#fff2cc 50%,#b98835 65%) 100% 0/280% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:shine 6s linear infinite}
+@keyframes shine{to{background-position:-90% 0}}
+@media(min-width:800px){
+.demo{grid-template-columns:1fr 1fr}.demo>p{grid-column:1/-1}
+.rest .in{grid-template-columns:1fr 1.3fr;gap:64px}
+ol{grid-template-columns:repeat(3,1fr);gap:36px}}
+@media(prefers-reduced-motion:reduce){.sig{animation:none;background-position:50% 0}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="in">
+<p class="name">وائل الزين</p>
+<h1>تطبيق لعملك، مصمم حسب طريقتك أنت</h1>
+<p class="lead">أصمم للمطاعم والشركات تطبيقات عربية سهلة، تفتح من الهاتف مباشرة وتغنيك عن الدفاتر والأوراق.</p>
+<a class="btn" data-wa="السلام عليكم، شاهدت صفحة أعمالك وأرغب في تطبيق لعملي.">راسلني على واتساب</a>
+<div class="demo">
+<p>جرّب بنفسك: اختر من القائمة، وشاهد الطلب كما يصل إلى المطعم.</p>
+<div class="menu"><strong>مطعم النموذج</strong><small>قائمة تجريبية، والأسعار للعرض فقط</small><div id="dishes"></div></div>
+<div class="chat"><strong>واتساب المطعم</strong><small>رسالة الطلب</small><div class="bubble" id="msg" aria-live="polite"></div></div>
+</div>
+</div></header>
+<main>
+<section class="rest"><div class="in">
+<div><h2>للمطاعم</h2><p>تطبيق باسم مطعمك وشعارك، يفتحه الزبون من رابط واحد.</p></div>
+<dl>
+<div><dt>الطلب يصل إلى واتساب المطعم</dt><dd>الأصناف والكميات والمجموع في رسالة واضحة.</dd></div>
+<div><dt>أنت تتحكم بكل شيء</dt><dd>تغيّر الأصناف والأسعار وأوقات العمل ورسوم التوصيل من لوحة خاصة بكلمة مرور.</dd></div>
+<div><dt>نقاط ولاء للزبائن</dt><dd>يجمع الزبون نقاطًا مع طلباته، فيعود إليك.</dd></div>
+<div><dt>التوصيل بيدك</dt><dd>توقفه وتعيده متى شئت، ويرى الزبون رسالة اعتذار لائقة.</dd></div>
+</dl>
+</div></section>
+<section class="biz"><div class="in">
+<h2>للشركات والأعمال</h2>
+<p class="sub">مجالات صممت لها. اضغط على ما يشبه عملك.</p>
+<details open><summary>عروض الأسعار والفواتير</summary><p>تكتب العرض مرة واحدة، فيُحفظ ويخرج ملف PDF جاهزًا للإرسال، ثم تحوّله إلى فاتورة عند الموافقة.</p><a data-wa="السلام عليكم، أرغب في تطبيق لعروض الأسعار والفواتير.">اطلب تطبيقًا للفواتير</a></details>
+<details><summary>الطلبات والموظفون والرواتب</summary><p>طلبات العملاء، والحضور والإجازات والسلف، والمصروفات والصندوق، مع تقارير ورسوم بيانية.</p><a data-wa="السلام عليكم، أرغب في تطبيق للطلبات والموظفين والرواتب.">اطلب تطبيقًا للموظفين والرواتب</a></details>
+<details><summary>المقاولات</summary><p>بطاقة لكل مشروع: قيمة العقد والدفعات والمشتريات، وكشف حساب للمالك منفصل عن حسابات المكتب.</p><a data-wa="السلام عليكم، أرغب في تطبيق لمشاريع المقاولات.">اطلب تطبيقًا للمقاولات</a></details>
+<details><summary>العقارات والمستندات</summary><p>المستأجرون والإيجار والماء والكهرباء لكل وحدة، وتنبيه قبل انتهاء السجلات والوثائق.</p><a data-wa="السلام عليكم، أرغب في تطبيق للعقارات والمستندات.">اطلب تطبيقًا للعقارات</a></details>
+<details><summary>مواقف السيارات</summary><p>تسجيل الدخول والخروج برقم اللوحة، ودخل اليوم والشهر، وبطاقة تصل إلى العميل على واتساب.</p><a data-wa="السلام عليكم، أرغب في تطبيق لمواقف السيارات.">اطلب تطبيقًا للمواقف</a></details>
+<details><summary>مغاسل السيارات</summary><p>سجل يومي بالعربية والبنغالية، والمجاميع الشهرية محمية برمز الإدارة.</p><a data-wa="السلام عليكم، أرغب في تطبيق لمغسلة سيارات.">اطلب تطبيقًا للمغسلة</a></details>
+</div></section>
+<section class="how"><div class="in">
+<h2>كيف نبدأ؟</h2>
+<ol>
+<li><p><b>تخبرني عن عملك.</b> رسالة واتساب تكفي: ماذا تسجل اليوم، وأين يضيع وقتك؟</p></li>
+<li><p><b>تجرب نموذجًا.</b> أرسل لك رابطًا تفتحه من هاتفك وتجربه بنفسك.</p></li>
+<li><p><b>نعدّل ثم نشغّل.</b> أضبط التطبيق حسب ملاحظاتك، ثم تبدأ العمل به.</p></li>
+</ol>
+</div></section>
+</main>
+<footer><div class="in">
+<h2>ما أكثر عمل يأخذ من وقتك؟</h2>
+<p>اكتبه لي، وأقترح عليك حلًا يناسبه.</p>
+<a class="btn" data-wa="السلام عليكم، أكثر عمل يأخذ من وقتي هو: ">راسلني على واتساب</a>
+<a class="mail" href="mailto:walzainn@gmail.com" dir="ltr">walzainn@gmail.com</a>
+<div class="sig">DESIGNED BY WAIL ELZAIN</div>
+</div></footer>
+<script>
+document.querySelectorAll('[data-wa]').forEach(a=>{a.href='https://wa.me/96894705916?text='+encodeURIComponent(a.dataset.wa);a.target='_blank';a.rel='noopener'});
+const items=[['مشاوي مشكلة',2500,1],['برجر دجاج',1200,0],['شوربة عدس',600,0],['عصير ليمون بالنعناع',700,1]];
+const f=n=>(n/1000).toFixed(3)+' ر.ع.',box=document.getElementById('dishes'),msg=document.getElementById('msg');
+items.forEach((it,i)=>{const d=document.createElement('div');d.className='dish';
+d.innerHTML=`<span>${it[0]}<b>${f(it[1])}</b></span><div class="qty"><button aria-label="زيادة ${it[0]}">+</button><output>0</output><button aria-label="إنقاص ${it[0]}">−</button></div>`;
+const [p,m]=d.querySelectorAll('button');p.onclick=()=>{if(it[2]<20)it[2]++;draw()};m.onclick=()=>{if(it[2])it[2]--;draw()};it.out=d.querySelector('output');it.m=m;box.append(d)});
+function draw(){let t=0,l=[];items.forEach(it=>{it.out.textContent=it[2];it.m.disabled=!it[2];if(it[2]){t+=it[1]*it[2];l.push(`${it[2]} × ${it[0]}: ${f(it[1]*it[2])}`)}});
+msg.textContent=l.length?'طلب جديد\n'+l.join('\n')+'\n\nالمجموع: '+f(t):'اضغط + بجانب أي صنف ليظهر الطلب هنا.'}
+draw();
+</script>
+</body></html>
