@@ -2,7 +2,7 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-j6/WhruQ6G/N+DNks3voW2VXE79S4n6n0uDaXhEiUSY='; style-src 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-hS9j5MJM/StOiauy/MtWUTC/Htyj8NZvaxQmGTDRZJ8='; style-src 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>اصنع تطبيقك مع وائل الزين</title>
@@ -87,7 +87,7 @@ h1{font-size:clamp(1.95rem,8.6vw,3.2rem);line-height:1.35}
 .st{display:flex;align-items:center;gap:2px}
 .st button{width:36px;height:36px;border-radius:12px;background:rgba(var(--c),.6);font-size:20px;line-height:1}
 .st b{min-width:22px;text-align:center}
-.act{margin-top:auto;width:100%;min-height:46px;border-radius:15px;font-weight:700;color:#1c1303;background:var(--gold)}
+.act{margin-top:auto;width:100%;min-height:46px;border-radius:15px;font-weight:700;color:#fff;background:rgb(var(--c))}
 .k{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px}
 .k b{font-size:18px;display:block}
 .spots{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
@@ -132,8 +132,8 @@ h1{font-size:clamp(1.95rem,8.6vw,3.2rem);line-height:1.35}
 .buy{display:flex;align-items:center;justify-content:space-between;margin:9px 0}
 .buy>b{font-size:20px}
 .buy .st{background:rgba(255,255,255,.09);border-radius:14px;padding:3px}
-.crt{margin-top:auto;width:100%;min-height:52px;border-radius:17px;padding:0 9px 0 14px;display:flex;align-items:center;gap:9px;font-weight:700;color:#1c1303;background:var(--gold)}
-.crt i{font-style:normal;min-width:32px;height:32px;border-radius:10px;background:#1c1303;color:#f8e3a0;display:grid;place-content:center}
+.crt{margin-top:auto;width:100%;min-height:52px;border-radius:17px;padding:0 9px 0 14px;display:flex;align-items:center;gap:9px;font-weight:700;color:#fff;background:rgb(var(--c))}
+.crt i{font-style:normal;min-width:32px;height:32px;border-radius:10px;background:rgba(0,0,0,.35);color:#fff;display:grid;place-content:center}
 .crt span:last-child{margin-inline-start:auto}
 .crt:disabled{filter:grayscale(1) brightness(.6)}
 .trk{display:grid;gap:0;margin:8px 0}
@@ -185,11 +185,11 @@ textarea{resize:vertical;min-height:84px}
 .fly{position:fixed;z-index:5;width:44px;height:44px;border-radius:13px;background:var(--gold);color:#1c1303;display:grid;place-content:center;pointer-events:none}
 /* العرض */
 .res{display:grid;gap:26px;justify-items:center}
-.show{perspective:1300px;padding-top:14px}
+.show{perspective:1300px;padding-top:14px;display:grid;justify-content:center}
 .show .phone{box-shadow:0 40px 90px rgba(0,0,0,.7),0 0 80px rgba(var(--c),.4);transition:transform .25s ease-out}
 .show.in .phone{animation:rev 1.3s cubic-bezier(.2,.9,.25,1)}
 @keyframes rev{from{transform:rotateY(-250deg) rotateX(24deg) scale(.4)}}
-.demo{color:#d9d2c3;text-align:center;font-size:14px;margin-top:10px}
+.demo{max-width:300px;margin-inline:auto;color:#d9d2c3;text-align:center;font-size:14px;margin-top:10px}
 .side{width:100%;max-width:520px}
 .side h2:first-child{margin-top:0}
 .tip{border:1px solid var(--line);background:var(--glass);border-radius:22px;padding:16px 18px}
@@ -204,6 +204,12 @@ textarea{resize:vertical;min-height:84px}
 .go>*{pointer-events:auto}
 .btn{flex:1;max-width:440px;min-height:54px;display:grid;place-content:center;text-align:center;text-decoration:none;font-weight:700;font-size:1.08rem;color:#1c1303;background:var(--gold);background-size:200% 100%;border-radius:17px;box-shadow:0 8px 34px rgba(227,181,76,.28),inset 0 1px 0 rgba(255,255,255,.6)}
 .btn[aria-disabled=true]{filter:grayscale(.9) brightness(.62)}
+.btn.wa1{background:#25d366;color:#04210f;display:flex;align-items:center;justify-content:center;gap:10px;box-shadow:0 8px 34px rgba(37,211,102,.35)}
+.in1{max-width:none;margin-top:11px}
+#fb{position:fixed;inset:0;z-index:8;background:rgba(0,0,0,.72);display:grid;align-items:end;justify-items:center}
+#fb>div{width:100%;max-width:520px;background:#14110c;border-top:1px solid var(--g2);border-radius:28px 28px 0 0;padding:22px 20px max(22px,env(safe-area-inset-bottom));display:grid;gap:11px;text-align:center}
+#fb b{font-size:1.3rem}#fb p{color:#d9d2c3;margin-bottom:4px}
+#fb a.o,#fb button{min-height:52px;border-radius:16px;background:rgba(255,255,255,.1);display:grid;place-content:center;text-decoration:none;color:#fff;font-weight:700}
 .bk{flex:none;width:54px;min-height:54px;border-radius:17px;border:1px solid var(--line);background:#14110c;display:grid;place-content:center}
 footer{text-align:center;padding-top:54px}
 footer>p{font-size:clamp(1.35rem,6vw,2rem);line-height:1.5;margin-bottom:34px}
@@ -218,6 +224,7 @@ footer>p{font-size:clamp(1.35rem,6vw,2rem);line-height:1.5;margin-bottom:34px}
 <header><span class="kufi gold">وائل الزين</span><nav class="gems" aria-label="الخطوات"></nav></header>
 <main id="app"></main>
 <div class="go"><button class="bk" id="bk" aria-label="الخطوة السابقة"><svg class="i"><path d="M9 5l7 7-7 7"/></svg></button><a class="btn" id="nx" href="#" role="button"></a></div>
+<div id="fb" role="dialog" aria-modal="true" aria-label="لم يفتح واتساب؟" hidden><div><b class="kufi gold">لم يفتح واتساب؟</b><p>اختر طريقة أخرى، ورسالتك جاهزة.</p><a class="btn wa1 in1" data-w="app" href="#">افتح تطبيق واتساب</a><a class="o" data-w="web" href="#">افتحه من المتصفح</a><button id="fbc">نسخ الرسالة</button><button id="fbx">تم الإرسال، أغلق النافذة</button></div></div>
 <script>
 {const HOME='walzainn-creator.github.io';if(location.protocol!='file:'&&!['localhost',HOME].includes(location.hostname))location.replace('https://'+HOME+'/app/');
 if(top!==self){document.documentElement.style.display='none';try{top.location=self.location.href}catch(e){}}}
@@ -272,7 +279,7 @@ const sum=L=>L.reduce((t,x)=>t+x[1]*x[2],0);
 const V={
 food:d=>{const n=d.L.length,q=d.q,x=d.L[q],c=d.L.reduce((t,y)=>t+y[2],0),t=sum(d.L),h=`style="--h:${x[5]}"`;
 if(d.z)return `<div class="sent"><div class="dish" ${h}>${dish(q,'mn')}</div><div class="dn">طلبك في الطريق إليك</div><div class="trk">${[['وصل الطلب إلى المطعم','chat'],['يُحضّر الآن','food'],['خرج مع المندوب','pin']].map((s,i)=>`<div style="--n:${i}">${ic(s[1])}${s[0]}</div>`).join('')}</div><div class="gl tot" style="font-size:15px"><span>نقاط الولاء من هذا الطلب</span><span class="gold">+${Math.floor(t/1000)}</span></div></div><button class="act" data-a="s">طلب جديد</button>`;
-return `<div class="cat">${d.L.map((y,i)=>`<button data-a="c${i}" aria-pressed="${i==q}">${y[3]}</button>`).join('')}</div><div class="dish ${d.an||''}" ${h}><button class="sd r" data-a="c${(q+n-1)%n}" aria-label="الطبق السابق">${dish((q+n-1)%n,'')}</button>${dish(q,'mn')}<button class="sd l" data-a="c${(q+1)%n}" aria-label="الطبق التالي">${dish((q+1)%n,'')}</button></div><div class="dn">${x[0]}</div><div class="dd">${x[4]}</div><div class="buy"><b class="gold">${om(x[1])}</b>${st(q,x[2])}</div><button class="crt" data-a="s" ${c?'':'disabled'}><i>${c}</i><span>أرسل الطلب</span><span>${om(t)}</span></button>`},
+return `<div class="cat">${d.L.map((y,i)=>`<button data-a="c${i}" aria-pressed="${i==q}">${y[3]}</button>`).join('')}</div><div class="dish ${d.an||''}" ${h}><button class="sd r" data-a="c${(q+n-1)%n}" aria-label="الطبق السابق">${dish((q+n-1)%n,'')}</button>${dish(q,'mn')}<button class="sd l" data-a="c${(q+1)%n}" aria-label="الطبق التالي">${dish((q+1)%n,'')}</button></div><div class="dn">${x[0]}</div><div class="dd">${x[4]}</div><div class="buy"><b class="gold">${om(x[1])}</b>${st(q,x[2])}</div><button class="crt" data-a="s" ${c?'':'disabled'}><i>${c}</i><span>اطلب الآن</span><span>${om(t)}</span></button>`},
 list:d=>d.L.map((x,i)=>`<div class="gl row"><div><b>${x[0]}</b><small>${om(x[1])}</small></div>${st(i,x[2])}</div>`).join('')+`<div class="gl tot"><span>المجموع</span><span>${om(sum(d.L))}</span></div><button class="act" data-a="s">${d.z?'تم. ابدأ من جديد':d.b}</button>`,
 spots:d=>`<div class="k"><div class="gl"><small>${d.k[0]}</small><b class="gold">${om(d.inc)}</b></div><div class="gl"><small>${d.k[1]}</small><b>${d.P.filter(Boolean).length} من 12</b></div></div><div class="spots">${d.P.map((p,i)=>`<button data-a="${i}" class="${p?'on':''}">${p?`<b>${p}</b>${d.w} ${i+1}`:`${d.w} ${i+1}<br>متاح`}</button>`).join('')}</div>`,
 pay:d=>{const t=d.S.reduce((a,s)=>a+s[1],0),p=d.S.reduce((a,s)=>a+s[1]*s[2],0),m=n=>n.toLocaleString('en')+' ر.ع.';return `<div class="gl row"><div class="ring" style="--p:${p/t*100}%">${Math.round(p/t*100)}%</div><div style="flex:1"><small>${d.w}</small><b>${m(t)}</b><small>المدفوع</small><b>${m(p)}</b></div></div>`+d.S.map((s,i)=>`<div class="gl row"><div><b>${s[0]}</b><small>${m(s[1])}</small></div><button class="pill ${s[2]?'ok':''}" data-a="${i}">${s[2]?'مدفوع':'سجّل الدفع'}</button></div>`).join('')},
@@ -299,7 +306,7 @@ const P=[
 ()=>stack()+`<div class="pane"><h2>طريقة العمل</h2><div class="opts">${dom().m.map((x,i)=>op('m',i,S.m==i,ic(['steps','ctl','spark'][i])+x)).join('')}</div><h2>من يستخدمه؟</h2><div class="opts three">${U.map((x,i)=>op('u',i,S.u==i,x)).join('')}</div></div>`,
 ()=>stack()+`<div class="pane"><h2 id="cnt"></h2><div class="opts two">${dom().f.map(k=>op('f',k,S.f.includes(k),ic(F[k][1])+F[k][0])).join('')}</div></div>`,
 ()=>stack()+`<div class="pane"><h2><label for="nm">اسم نشاطك (اختياري)</label></h2><input id="nm" maxlength="26" autocomplete="organization" placeholder="مثال: مطعم الواحة" value="${esc(S.nm)}"><h2>اللون</h2><div class="sw">${CO.map((c,i)=>`<button data-co="${i}" aria-label="${c[0]}" aria-pressed="${S.co==i}" style="background:rgb(${c[1]})"></button>`).join('')}</div><h2>الأجهزة</h2><div class="opts three">${DV.map((x,i)=>op('dv',i,S.dv==i,x)).join('')}</div><h2>اللغة</h2><div class="opts three">${LG.map((x,i)=>op('lg',i,S.lg==i,x)).join('')}</div></div>`,
-()=>`<div class="res"><div><div class="show" id="show"></div><p class="demo">المس الشاشة وجرّبها. البيانات تجريبية.</p></div><div class="side"><div class="tip" id="tip"></div><h2><label for="no">ملاحظة للمهندس (اختياري)</label></h2><textarea id="no" maxlength="400" placeholder="اكتب أي تفصيل يهمك">${esc(S.no)}</textarea><h2>هكذا سيصل طلبك</h2><div class="wa"><div class="msg" id="msg"></div><button class="cp" id="cp">نسخ الرسالة</button><p class="alt">إن لم يفتح واتساب، انسخ الرسالة وأرسلها إلى <b dir="ltr">+968 9470 5916</b></p></div><button class="again" id="ag">ابدأ تصورًا جديدًا</button></div></div>
+()=>`<div class="res"><div><div class="show" id="show"></div><p class="demo">هذه الشاشة للتجربة فقط. لإرسال رغبتك اضغط الزر الأخضر.</p></div><div class="side"><div class="tip" id="tip"></div><h2><label for="no">ملاحظة للمهندس (اختياري)</label></h2><textarea id="no" maxlength="400" placeholder="اكتب أي تفصيل يهمك">${esc(S.no)}</textarea><h2>هكذا سيصل طلبك</h2><div class="wa"><div class="msg" id="msg"></div><a class="btn wa1 in1" data-w="main" href="https://wa.me/96894705916">أرسل للمهندس على واتساب</a><button class="cp" id="cp">نسخ الرسالة</button><p class="alt">إن لم يفتح واتساب، انسخ الرسالة وأرسلها إلى <b dir="ltr">+968 9470 5916</b></p></div><button class="again" id="ag">ابدأ تصورًا جديدًا</button></div></div>
 <footer><p class="kufi gold">اختر رغبتك، ولنبدأ بتطوير أعمالك معًا</p><div class="sig"><small>DESIGNED BY</small><div class="n">${[...'WAIL ELZAIN'].map(c=>c==' '?' ':`<span>${c}</span>`).join('')}</div><div class="dia"><i></i></div></div></footer>`];
 function text(){const d=dom(),L=['السلام عليكم مهندس وائل،','صممت تصور تطبيقي في صفحتك، وهذه رغبتي:','','المجال: '+(d.x&&S.idea.trim()?S.idea.trim():d.n)];
 if(S.nm.trim())L.push('اسم النشاط: '+S.nm.trim());
@@ -310,8 +317,8 @@ if(S.no.trim())L.push('','ملاحظتي: '+S.no.trim());
 L.push('','كم تكلفة هذا التطبيق؟','وكم يحتاج من الوقت؟','وبماذا تنصحني؟');return L.join('\n')}
 const ready=()=>S.p==0?(!dom().x||S.idea.trim().length>1):S.p==1?S.m!=null&&S.u!=null:S.p==2?S.f.length>0:true;
 function bar(){const ok=ready();bk.hidden=S.p==0;nx.setAttribute('aria-disabled',!ok);
-nx.textContent=S.p==4?'أرسل للمهندس':!ok?['اكتب فكرتك أولًا','اختر الطريقة والمستخدمين','اختر ميزة واحدة على الأقل'][S.p]:['هذا نشاطي','التالي','التالي','اعرض تطبيقي'][S.p];
-if(S.p==4){const m=text();$('#msg').textContent=m;nx.href='https://wa.me/'+TEL;nx.removeAttribute('role')}else{nx.href='#';nx.setAttribute('role','button')}
+nx.textContent=S.p==4?'أرسل للمهندس على واتساب':!ok?['اكتب فكرتك أولًا','اختر الطريقة والمستخدمين','اختر ميزة واحدة على الأقل'][S.p]:['هذا نشاطي','التالي','التالي','اعرض تطبيقي'][S.p];
+if(S.p==4){const m=text();$('#msg').textContent=m;nx.href='https://wa.me/'+TEL;nx.dataset.w='main';nx.classList.add('wa1');nx.removeAttribute('role')}else{nx.href='#';delete nx.dataset.w;nx.classList.remove('wa1');nx.setAttribute('role','button')}
 $('.gems').innerHTML=['المجال','الآلية','الاحتياجات','الهوية','العرض'].map((g,i)=>`<button data-s="${i}" class="${i==S.p?'on':i<S.p?'ok':''}" aria-label="${g}" ${i==S.p?'aria-current="step"':''} ${i>S.p?'disabled':''}><i></i></button>`).join('');
 document.documentElement.style.setProperty('--c',S.p==0?dom().c:col());
 const c=$('#cnt');if(c)c.textContent=S.f.length?`اخترت ${S.f.length} من ${dom().f.length}`:'المس ما تحتاجه';save()}
@@ -326,7 +333,7 @@ if(!p)wheel();
 if(p==4){live=JSON.parse(JSON.stringify(dom()));tab=0;phone();tip();$('#show').classList.add('in');setTimeout(()=>$('#show')?.classList.remove('in'),1400);burst()}
 bar();scrollTo({top:0,behavior:'instant'})}
 function go(n,h=1){S.p=n;pos=S.d;if(h)try{history.pushState({p:n},'')}catch(e){}draw()}
-addEventListener('popstate',e=>{S.p=e.state?.p??0;draw()});
+addEventListener('popstate',e=>{$('#fb').hidden=true;S.p=e.state?.p??0;draw()});
 /* عجلة الهواتف */
 let raf=0;
 function wheel(){const w=$('#wh'),N=D.length,cs=[...w.children];
@@ -342,9 +349,17 @@ w.onpointerup=up;w.onpointercancel=e=>{if(x0!=null){x0=null;to(Math.round(pos))}
 $('#nt').onclick=()=>to(Math.round(pos)+1);$('#pv').onclick=()=>to(Math.round(pos)-1);
 lay();lab()}
 /* الأحداث */
-const arm=()=>{if(S.p!=4)return;nx.href='https://wa.me/'+TEL+'?text='+encodeURIComponent(text());setTimeout(()=>{if(S.p==4)nx.href='https://wa.me/'+TEL},1500)};
-nx.addEventListener('pointerup',arm);
-nx.onclick=e=>{if(S.p==4)return arm();e.preventDefault();if(!ready()){if(S.p==0)$('#idea').focus();return}
+/* فتح واتساب: التطبيق مباشرة على أندرويد، ورابط واتساب الرسمي على غيره */
+const UA=navigator.userAgent,AND=/Android/i.test(UA)&&!/; wv\)/.test(UA)&&top===self;
+const link=w=>{const t=encodeURIComponent(text()),web='https://api.whatsapp.com/send?phone='+TEL+'&text='+t,me='https://wa.me/'+TEL+'?text='+t;
+return w=='web'?web:w=='app'?'whatsapp://send?phone='+TEL+'&text='+t:AND?'intent://send?phone='+TEL+'&text='+t+'#Intent;scheme=whatsapp;S.browser_fallback_url='+encodeURIComponent(me)+';end':me};
+const fb=$('#fb');let ft=0;
+const arm=e=>{const l=e.target.closest?.('a[data-w]');if(!l||S.p!=4)return;l.href=link(l.dataset.w);
+if(e.type=='click'){clearTimeout(ft);if(l.dataset.w=='main')ft=setTimeout(()=>fb.hidden=false,2200);setTimeout(()=>l.href='https://wa.me/'+TEL,1500)}};
+document.addEventListener('pointerup',arm,true);document.addEventListener('click',arm,true);
+addEventListener('pagehide',()=>clearTimeout(ft));document.addEventListener('visibilitychange',()=>{if(document.hidden)clearTimeout(ft)});
+$('#fbx').onclick=()=>fb.hidden=true;$('#fbc').onclick=e=>copy(e.currentTarget);
+nx.onclick=e=>{if(S.p==4)return;e.preventDefault();if(!ready()){if(S.p==0)$('#idea').focus();return}
 if(S.p==3){const s=$('.stack');if(calm||!s)return go(4);nx.setAttribute('aria-disabled',true);nx.textContent='نجمع طبقات تطبيقك';scrollTo({top:0});s.querySelectorAll('.pl').forEach(x=>x.classList.add('lit'));s.classList.add('fold');S.p=3.5;setTimeout(()=>go(4),1250);return}
 if(S.p<3)go(S.p+1)};
 bk.onclick=()=>S.p>=1&&S.p!=3.5&&go(S.p-1);
